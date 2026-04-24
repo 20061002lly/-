@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寻踪文脉 - 首页</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+    <header>
+        <div class="nav-background"></div>
+        <h1>寻踪文脉</h1>
+        <nav>
+            <ul>
+                <li class="active">
+                    <a href="index.html">
+                        <span class="icon">🏮</span>
+                        <span>首页</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="destinations.html">
+                        <span class="icon">📋</span>
+                        <span>文化列表</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="exhibition.html">
+                        <span class="icon">🏛️</span>
+                        <span>非遗展馆</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="travel.html">
+                        <span class="icon">🗺️</span>
+                        <span>旅游线路</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="map-section">
+            <h2>中国文化区域分布</h2>
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <div class="hand-drawn-map" id="chinaMap">
+                        <!-- 江南文化 -->
+                        <div class="culture-region jiangnan" data-culture="江南文化" title="江南文化">
+                            <span class="region-name">江南文化</span>
+                        </div>
+                        <!-- 京韵文化 -->
+                        <div class="culture-region jingyun" data-culture="京韵文化" title="京韵文化">
+                            <span class="region-name">京韵文化</span>
+                        </div>
+                        <!-- 关中文化 -->
+                        <div class="culture-region guanzhong" data-culture="关中文化" title="关中文化">
+                            <span class="region-name">关中文化</span>
+                        </div>
+                        <!-- 巴蜀文化 -->
+                        <div class="culture-region bashu" data-culture="巴蜀文化" title="巴蜀文化">
+                            <span class="region-name">巴蜀文化</span>
+                        </div>
+                        <!-- 岭南文化 -->
+                        <div class="culture-region lingnan" data-culture="岭南文化" title="岭南文化">
+                            <span class="region-name">岭南文化</span>
+                        </div>
+                        <!-- 闽南文化 -->
+                        <div class="culture-region minnan" data-culture="闽南文化" title="闽南文化">
+                            <span class="region-name">闽南文化</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="culture-legend">
+                    <h3>文化区域图例</h3>
+                    <ul>
+                        <li>
+                            <span class="legend-line jiangnan"></span>
+                            <span>江南文化</span>
+                        </li>
+                        <li>
+                            <span class="legend-line jingyun"></span>
+                            <span>京韵文化</span>
+                        </li>
+                        <li>
+                            <span class="legend-line guanzhong"></span>
+                            <span>关中文化</span>
+                        </li>
+                        <li>
+                            <span class="legend-line bashu"></span>
+                            <span>巴蜀文化</span>
+                        </li>
+                        <li>
+                            <span class="legend-line lingnan"></span>
+                            <span>岭南文化</span>
+                        </li>
+                        <li>
+                            <span class="legend-line minnan"></span>
+                            <span>闽南文化</span>
+                        </li>
+                    </ul>
+                    <p class="legend-hint">请点击地图上的文化名称</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="intro-section">
+            <h2>关于寻踪文脉</h2>
+            <p>寻踪文脉是一个面向广大游客的旅游小程序，旨在通过科普地域景点风光以及当地的非遗文化，让游客更深入地了解中国的文化多样性。</p>
+            <p>我们收录了江南文化、京韵文化、关中文化、巴蜀文化、岭南文化、闽南文化等多个文化区域的信息，为您提供丰富的旅游参考。</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 寻踪文脉 版权所有</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

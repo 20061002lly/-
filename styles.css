@@ -1,0 +1,597 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* 头部样式 */
+header {
+    position: relative;
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.nav-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Chinese%20traditional%20landscape%20painting%20with%20mountains%20and%20rivers%20in%20golden%20color%20style&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.9;
+    z-index: -1;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+nav li.active a {
+    background-color: rgba(255,255,255,0.3);
+    font-weight: bold;
+}
+
+nav .icon {
+    font-size: 1.2rem;
+}
+
+/* 主内容样式 */
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #4a6fa5;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+section h3 {
+    color: #555;
+    margin: 1.5rem 0 1rem;
+    font-size: 1.2rem;
+}
+
+section h4 {
+    color: #666;
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* 地图样式 */
+.map-section {
+    position: relative;
+}
+
+.map-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.map-wrapper {
+    flex: 1;
+    min-width: 400px;
+    position: relative;
+}
+
+.hand-drawn-map {
+    width: 100%;
+    height: 500px;
+    background-color: #f8f4e9;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #d4c8b0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 手绘地图背景 */
+.hand-drawn-map::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=hand-drawn%20sketch%20of%20China%20map%20with%20simplified%20details%20in%20ink%20style&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.culture-region {
+    position: absolute;
+    border: 3px solid;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.8;
+    z-index: 1;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.culture-region:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* 文化区域颜色 */
+.jiangnan {
+    border-color: #ff6b6b;
+}
+
+.jingyun {
+    border-color: #4ecdc4;
+}
+
+.guanzhong {
+    border-color: #45b7d1;
+}
+
+.bashu {
+    border-color: #96ceb4;
+}
+
+.lingnan {
+    border-color: #ffeaa7;
+}
+
+.minnan {
+    border-color: #dda0dd;
+}
+
+/* 地图区域位置 */
+.jiangnan {
+    top: 120px;
+    left: 300px;
+    width: 150px;
+    height: 100px;
+}
+
+.jingyun {
+    top: 80px;
+    left: 250px;
+    width: 100px;
+    height: 80px;
+}
+
+.guanzhong {
+    top: 100px;
+    left: 180px;
+    width: 120px;
+    height: 90px;
+}
+
+.bashu {
+    top: 150px;
+    left: 100px;
+    width: 120px;
+    height: 120px;
+}
+
+.lingnan {
+    top: 250px;
+    left: 320px;
+    width: 100px;
+    height: 100px;
+}
+
+.minnan {
+    top: 220px;
+    left: 380px;
+    width: 80px;
+    height: 80px;
+}
+
+/* 地图区域名称样式 */
+.region-name {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+}
+
+/* 3D效果 */
+.artifact {
+    font-size: 1.5rem;
+    transition: transform 0.5s ease;
+}
+
+.artifact.3d-effect {
+    transform-style: preserve-3d;
+    animation: rotate 5s infinite linear;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+/* 图例样式 */
+.culture-legend {
+    flex: 1;
+    min-width: 300px;
+}
+
+.legend-line {
+    display: inline-block;
+    width: 30px;
+    height: 3px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.culture-legend ul {
+    list-style: none;
+}
+
+.culture-legend li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.legend-hint {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #e74c3c;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    background-color: #fff3cd;
+    border-radius: 4px;
+    border: 1px solid #ffc107;
+}
+
+/* 介绍部分样式 */
+.intro-section p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* 文化列表样式 */
+.destinations-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.destination-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.destination-card .card-content {
+    padding: 1.5rem;
+}
+
+.destination-card h3 {
+    margin-top: 0;
+    color: #4a6fa5;
+}
+
+.destination-card p {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.destination-card .非遗文化 {
+    font-size: 0.8rem;
+    color: #888;
+    font-style: italic;
+}
+
+.detail-btn {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    background-color: #4a6fa5;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.detail-btn:hover {
+    background-color: #3a5a8a;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* 目的地详情样式 */
+.culture-intro {
+    margin-bottom: 2rem;
+}
+
+.intangible-culture,
+.scenic-spots {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.intangible-item,
+.spot-item {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.intangible-item img,
+.spot-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.intangible-item .item-content,
+.spot-item .item-content {
+    padding: 1.5rem;
+}
+
+.intangible-item .inheritor {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 0.5rem;
+}
+
+/* 非遗展馆样式 */
+.exhibition-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.exhibition-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.exhibition-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.exhibition-card .card-content {
+    padding: 1.5rem;
+}
+
+.exhibition-card h3 {
+    margin-top: 0;
+    color: #4a6fa5;
+}
+
+.exhibition-card .info-item {
+    display: flex;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.exhibition-card .info-label {
+    font-weight: bold;
+    margin-right: 10px;
+    min-width: 80px;
+}
+
+/* 旅游线路样式 */
+.travel-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.travel-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.travel-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.travel-card .card-content {
+    padding: 1.5rem;
+}
+
+.travel-card h3 {
+    margin-top: 0;
+    color: #4a6fa5;
+}
+
+.travel-card .itinerary {
+    margin: 1rem 0;
+}
+
+.travel-card .itinerary-day {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.travel-card .folk-activities {
+    margin: 1rem 0;
+}
+
+.travel-card .folk-activities ul {
+    margin-left: 1.5rem;
+}
+
+.travel-card .contact-info {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+/* 底部样式 */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .map-container {
+        flex-direction: column;
+    }
+    
+    .map-wrapper {
+        min-width: 100%;
+    }
+    
+    .hand-drawn-map {
+        height: 400px;
+    }
+    
+    .culture-region {
+        position: absolute;
+    }
+    
+    .jiangnan {
+        top: 100px;
+        left: 200px;
+        width: 120px;
+        height: 80px;
+    }
+    
+    .jingyun {
+        top: 60px;
+        left: 180px;
+        width: 80px;
+        height: 60px;
+    }
+    
+    .guanzhong {
+        top: 80px;
+        left: 120px;
+        width: 100px;
+        height: 70px;
+    }
+    
+    .bashu {
+        top: 120px;
+        left: 60px;
+        width: 100px;
+        height: 100px;
+    }
+    
+    .lingnan {
+        top: 200px;
+        left: 220px;
+        width: 80px;
+        height: 80px;
+    }
+    
+    .minnan {
+        top: 180px;
+        left: 280px;
+        width: 60px;
+        height: 60px;
+    }
+    
+    .intangible-culture,
+    .scenic-spots,
+    .exhibition-container,
+    .travel-container {
+        grid-template-columns: 1fr;
+    }
+}
